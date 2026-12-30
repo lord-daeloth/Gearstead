@@ -1,5 +1,5 @@
 addon.name = 'gearstead'
-addon.author = 'Gearstead contributors'
+addon.author = 'Daeloth and Codex'
 addon.version = '1.0.0'
 addon.desc = 'Manual equipment choices for combat and crafting.'
 
